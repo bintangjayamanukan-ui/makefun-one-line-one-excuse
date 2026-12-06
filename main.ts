@@ -3,12 +3,12 @@
 // studio's biggest game to /output/entry.txt.
 //
 // The line is one sentence, 1-200 characters, written for this bounty:
-// a studio statement that quietly falls apart — the NPCs have unionised
-// and now even handing the hero a sword requires a lunch break first.
+// a studio statement that quietly falls apart — the NPCs have formed
+// a union and now even saving the world requires clocking in first.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "We're delaying the game because the NPCs unionised, and now every quest giver takes a legally mandated lunch break before handing the hero the sword.";
+  "We're delaying the game because the NPCs formed a union, and their first demand is that the hero clock in before saving the world.";
 
 const MAX_CHARS = 200;
 
